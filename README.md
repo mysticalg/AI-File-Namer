@@ -78,3 +78,5 @@ All outputs are uploaded as workflow artifacts:
 
 If you'd like to support this project, you can buy me a coffee:
 [buymeacoffee.com/dhooksterm](https://buymeacoffee.com/dhooksterm)
+
+Donate with crypto — Solana (SOL): `G7UcLGoFL8fMuJk1D2eHBCtX8sLYedLZygg4kmK9Kwuw`
